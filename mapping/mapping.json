@@ -1,0 +1,1403 @@
+[
+ {
+  "z52": "U+0020",
+  "char": " ",
+  "class": "space",
+  "unicode": [
+   "U+0020"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "SPACE"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1801",
+  "char": "᠁",
+  "class": "mark",
+  "unicode": [
+   "U+1801"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN ELLIPSIS"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1802",
+  "char": "᠂",
+  "class": "mark",
+  "unicode": [
+   "U+1802"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN COMMA"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1803",
+  "char": "᠃",
+  "class": "mark",
+  "unicode": [
+   "U+1803"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN FULL STOP"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1804",
+  "char": "᠄",
+  "class": "mark",
+  "unicode": [
+   "U+1804"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN COLON"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1805",
+  "char": "᠅",
+  "class": "mark",
+  "unicode": [
+   "U+1805"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN FOUR DOTS"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1808",
+  "char": "᠈",
+  "class": "mark",
+  "unicode": [
+   "U+1808"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN MANCHU COMMA"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1809",
+  "char": "᠉",
+  "class": "mark",
+  "unicode": [
+   "U+1809"
+  ],
+  "note": "Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.",
+  "unicodeNames": [
+   "MONGOLIAN MANCHU FULL STOP"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+184F",
+  "char": "ᡏ",
+  "class": "punctuation",
+  "unicode": [
+   "U+00B7"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MIDDLE DOT"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1850",
+  "char": "ᡐ",
+  "class": "punctuation",
+  "unicode": [
+   "U+2048"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "QUESTION EXCLAMATION MARK"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1851",
+  "char": "ᡑ",
+  "class": "punctuation",
+  "unicode": [
+   "U+2049"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "EXCLAMATION QUESTION MARK"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1852",
+  "char": "ᡒ",
+  "class": "punctuation",
+  "unicode": [
+   "U+0021"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "EXCLAMATION MARK"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1853",
+  "char": "ᡓ",
+  "class": "punctuation",
+  "unicode": [
+   "U+003F"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "QUESTION MARK"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1854",
+  "char": "ᡔ",
+  "class": "punctuation",
+  "unicode": [
+   "U+003B"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "SEMICOLON"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1855",
+  "char": "ᡕ",
+  "class": "punctuation",
+  "unicode": [
+   "U+0028"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "LEFT PARENTHESIS"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1856",
+  "char": "ᡖ",
+  "class": "punctuation",
+  "unicode": [
+   "U+0029"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "RIGHT PARENTHESIS"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1857",
+  "char": "ᡗ",
+  "class": "punctuation",
+  "unicode": [
+   "U+3008"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "LEFT ANGLE BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1858",
+  "char": "ᡘ",
+  "class": "punctuation",
+  "unicode": [
+   "U+3009"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "RIGHT ANGLE BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1859",
+  "char": "ᡙ",
+  "class": "punctuation",
+  "unicode": [
+   "U+3014"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "LEFT TORTOISE SHELL BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+185A",
+  "char": "ᡚ",
+  "class": "punctuation",
+  "unicode": [
+   "U+3015"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "RIGHT TORTOISE SHELL BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+185B",
+  "char": "ᡛ",
+  "class": "punctuation",
+  "unicode": [
+   "U+300A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "LEFT DOUBLE ANGLE BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+185C",
+  "char": "ᡜ",
+  "class": "punctuation",
+  "unicode": [
+   "U+300B"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "RIGHT DOUBLE ANGLE BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+185D",
+  "char": "ᡝ",
+  "class": "punctuation",
+  "unicode": [
+   "U+300E"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "LEFT WHITE CORNER BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+185E",
+  "char": "ᡞ",
+  "class": "punctuation",
+  "unicode": [
+   "U+300F"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "RIGHT WHITE CORNER BRACKET"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+185F",
+  "char": "ᡟ",
+  "class": "punctuation",
+  "unicode": [
+   "U+002C"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "COMMA"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1860",
+  "char": "ᡠ",
+  "class": "punctuation",
+  "unicode": [
+   "U+00D7"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MULTIPLICATION SIGN"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1861",
+  "char": "ᡡ",
+  "class": "punctuation",
+  "unicode": [
+   "U+203B"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "REFERENCE MARK"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1862",
+  "char": "ᡢ",
+  "class": "punctuation",
+  "unicode": [
+   "U+002D"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "HYPHEN-MINUS"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1863",
+  "char": "ᡣ",
+  "class": "punctuation",
+  "unicode": [
+   "U+007C"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "VERTICAL LINE"
+  ],
+  "base": null,
+  "baseName": null,
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1865",
+  "char": "ᡥ",
+  "class": "letter",
+  "unicode": [
+   "U+1821"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER E"
+  ],
+  "base": "U+1821",
+  "baseName": "MONGOLIAN LETTER E",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1866",
+  "char": "ᡦ",
+  "class": "letter",
+  "unicode": [],
+  "note": "No independent Unicode correspondence: a word-final element that Unicode text expresses only through the final form of the preceding letter. The reference fragment tables absorb it into the preceding letters' forms.",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1867",
+  "char": "ᡧ",
+  "class": "letter",
+  "unicode": [
+   "U+1820"
+  ],
+  "unicodeHundii": [
+   "U+1821"
+  ],
+  "note": "Depends on the word's vowel harmony: A in masculine (chagh) words, E in feminine (hundii) words.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER A"
+  ],
+  "base": "U+1820",
+  "baseName": "MONGOLIAN LETTER A",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+186A"
+  ]
+ },
+ {
+  "z52": "U+1868",
+  "char": "ᡨ",
+  "class": "letter",
+  "unicode": [
+   "U+180E",
+   "U+1820"
+  ],
+  "unicodeHundii": [
+   "U+180E",
+   "U+1821"
+  ],
+  "note": "Depends on the word's vowel harmony: Mongolian Vowel Separator + A in masculine (chagh) words, Mongolian Vowel Separator + E in feminine (hundii) words. The separated vowel is written with the Mongolian vowel separator (MVS).",
+  "unicodeNames": [
+   "MONGOLIAN VOWEL SEPARATOR",
+   "MONGOLIAN LETTER A"
+  ],
+  "base": "U+1820",
+  "baseName": "MONGOLIAN LETTER A",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+186A",
+  "char": "ᡪ",
+  "class": "letter",
+  "unicode": [
+   "U+1820"
+  ],
+  "unicodeHundii": [
+   "U+1821"
+  ],
+  "note": "Depends on the word's vowel harmony: A in masculine (chagh) words, E in feminine (hundii) words.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER A"
+  ],
+  "base": "U+1820",
+  "baseName": "MONGOLIAN LETTER A",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1867"
+  ]
+ },
+ {
+  "z52": "U+186B",
+  "char": "ᡫ",
+  "class": "letter",
+  "unicode": [
+   "U+1822"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER I"
+  ],
+  "base": "U+1822",
+  "baseName": "MONGOLIAN LETTER I",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+186C",
+  "char": "ᡬ",
+  "class": "letter",
+  "unicode": [
+   "U+180D",
+   "U+1822"
+  ],
+  "note": "The distinction is carried by FVS3 — an optional, invisible selector.",
+  "unicodeNames": [
+   "MONGOLIAN FREE VARIATION SELECTOR THREE",
+   "MONGOLIAN LETTER I"
+  ],
+  "base": "U+1822",
+  "baseName": "MONGOLIAN LETTER I",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+186D",
+  "char": "ᡭ",
+  "class": "letter",
+  "unicode": [
+   "U+1823"
+  ],
+  "unicodeHundii": [
+   "U+1826"
+  ],
+  "note": "Depends on the word's vowel harmony: O in masculine (chagh) words, Ue in feminine (hundii) words.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER O"
+  ],
+  "base": "U+1823",
+  "baseName": "MONGOLIAN LETTER O",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+186E",
+  "char": "ᡮ",
+  "class": "letter",
+  "unicode": [],
+  "note": "No Unicode correspondence: the reference fragment tables map every fragment containing this code to the empty string. The distinction it carries is not represented in Unicode text at all.",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+186F",
+  "char": "ᡯ",
+  "class": "letter",
+  "unicode": [
+   "U+1828"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER NA"
+  ],
+  "base": "U+1828",
+  "baseName": "MONGOLIAN LETTER NA",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1870",
+  "char": "ᡰ",
+  "class": "letter",
+  "unicode": [
+   "U+1828",
+   "U+180E",
+   "U+1820"
+  ],
+  "unicodeHundii": [
+   "U+1828",
+   "U+180E",
+   "U+1821"
+  ],
+  "note": "Depends on the word's vowel harmony: Na + Mongolian Vowel Separator + A in masculine (chagh) words, Na + Mongolian Vowel Separator + E in feminine (hundii) words. The separated vowel is written with the Mongolian vowel separator (MVS).",
+  "unicodeNames": [
+   "MONGOLIAN LETTER NA",
+   "MONGOLIAN VOWEL SEPARATOR",
+   "MONGOLIAN LETTER A"
+  ],
+  "base": "U+1828",
+  "baseName": "MONGOLIAN LETTER NA",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1871",
+  "char": "ᡱ",
+  "class": "letter",
+  "unicode": [
+   "U+1828",
+   "U+180B"
+  ],
+  "note": "The distinction is carried by FVS1 — an optional, invisible selector.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER NA",
+   "MONGOLIAN FREE VARIATION SELECTOR ONE"
+  ],
+  "base": "U+1828",
+  "baseName": "MONGOLIAN LETTER NA",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1872",
+  "char": "ᡲ",
+  "class": "letter",
+  "unicode": [
+   "U+182A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER BA"
+  ],
+  "base": "U+182A",
+  "baseName": "MONGOLIAN LETTER BA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1873",
+   "U+1874"
+  ]
+ },
+ {
+  "z52": "U+1873",
+  "char": "ᡳ",
+  "class": "letter",
+  "unicode": [
+   "U+182A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER BA"
+  ],
+  "base": "U+182A",
+  "baseName": "MONGOLIAN LETTER BA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1872",
+   "U+1874"
+  ]
+ },
+ {
+  "z52": "U+1874",
+  "char": "ᡴ",
+  "class": "letter",
+  "unicode": [
+   "U+182A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER BA"
+  ],
+  "base": "U+182A",
+  "baseName": "MONGOLIAN LETTER BA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1872",
+   "U+1873"
+  ]
+ },
+ {
+  "z52": "U+1875",
+  "char": "ᡵ",
+  "class": "letter",
+  "unicode": [
+   "U+182B"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER PA"
+  ],
+  "base": "U+182B",
+  "baseName": "MONGOLIAN LETTER PA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1876",
+   "U+1877"
+  ]
+ },
+ {
+  "z52": "U+1876",
+  "char": "ᡶ",
+  "class": "letter",
+  "unicode": [
+   "U+182B"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER PA"
+  ],
+  "base": "U+182B",
+  "baseName": "MONGOLIAN LETTER PA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1875",
+   "U+1877"
+  ]
+ },
+ {
+  "z52": "U+1877",
+  "char": "ᡷ",
+  "class": "letter",
+  "unicode": [
+   "U+182B"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER PA"
+  ],
+  "base": "U+182B",
+  "baseName": "MONGOLIAN LETTER PA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1875",
+   "U+1876"
+  ]
+ },
+ {
+  "z52": "U+1878",
+  "char": "ᡸ",
+  "class": "letter",
+  "unicode": [
+   "U+182C"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER QA"
+  ],
+  "base": "U+182C",
+  "baseName": "MONGOLIAN LETTER QA",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1887",
+  "char": "ᢇ",
+  "class": "letter",
+  "unicode": [
+   "U+182C",
+   "U+180D"
+  ],
+  "note": "The distinction is carried by FVS3 — an optional, invisible selector.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER QA",
+   "MONGOLIAN FREE VARIATION SELECTOR THREE"
+  ],
+  "base": "U+182C",
+  "baseName": "MONGOLIAN LETTER QA",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1888",
+  "char": "ᢈ",
+  "class": "letter",
+  "unicode": [
+   "U+182D"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER GA"
+  ],
+  "base": "U+182D",
+  "baseName": "MONGOLIAN LETTER GA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+188A",
+   "U+188B"
+  ]
+ },
+ {
+  "z52": "U+1889",
+  "char": "ᢉ",
+  "class": "letter",
+  "unicode": [
+   "U+182D",
+   "U+180E",
+   "U+1820"
+  ],
+  "note": "Written with a separated final vowel (MVS).",
+  "unicodeNames": [
+   "MONGOLIAN LETTER GA",
+   "MONGOLIAN VOWEL SEPARATOR",
+   "MONGOLIAN LETTER A"
+  ],
+  "base": "U+182D",
+  "baseName": "MONGOLIAN LETTER GA",
+  "sharedBase": true,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+188A",
+  "char": "ᢊ",
+  "class": "letter",
+  "unicode": [
+   "U+182D"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER GA"
+  ],
+  "base": "U+182D",
+  "baseName": "MONGOLIAN LETTER GA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1888",
+   "U+188B"
+  ]
+ },
+ {
+  "z52": "U+188B",
+  "char": "ᢋ",
+  "class": "letter",
+  "unicode": [
+   "U+182D"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER GA"
+  ],
+  "base": "U+182D",
+  "baseName": "MONGOLIAN LETTER GA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1888",
+   "U+188A"
+  ]
+ },
+ {
+  "z52": "U+188C",
+  "char": "ᢌ",
+  "class": "letter",
+  "unicode": [
+   "U+182E"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER MA"
+  ],
+  "base": "U+182E",
+  "baseName": "MONGOLIAN LETTER MA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+188D",
+   "U+188E"
+  ]
+ },
+ {
+  "z52": "U+188D",
+  "char": "ᢍ",
+  "class": "letter",
+  "unicode": [
+   "U+182E"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER MA"
+  ],
+  "base": "U+182E",
+  "baseName": "MONGOLIAN LETTER MA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+188C",
+   "U+188E"
+  ]
+ },
+ {
+  "z52": "U+188E",
+  "char": "ᢎ",
+  "class": "letter",
+  "unicode": [
+   "U+182E"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER MA"
+  ],
+  "base": "U+182E",
+  "baseName": "MONGOLIAN LETTER MA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+188C",
+   "U+188D"
+  ]
+ },
+ {
+  "z52": "U+188F",
+  "char": "ᢏ",
+  "class": "letter",
+  "unicode": [
+   "U+182F"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER LA"
+  ],
+  "base": "U+182F",
+  "baseName": "MONGOLIAN LETTER LA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1890",
+   "U+1891"
+  ]
+ },
+ {
+  "z52": "U+1890",
+  "char": "ᢐ",
+  "class": "letter",
+  "unicode": [
+   "U+182F"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER LA"
+  ],
+  "base": "U+182F",
+  "baseName": "MONGOLIAN LETTER LA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+188F",
+   "U+1891"
+  ]
+ },
+ {
+  "z52": "U+1891",
+  "char": "ᢑ",
+  "class": "letter",
+  "unicode": [
+   "U+182F"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER LA"
+  ],
+  "base": "U+182F",
+  "baseName": "MONGOLIAN LETTER LA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+188F",
+   "U+1890"
+  ]
+ },
+ {
+  "z52": "U+1893",
+  "char": "ᢓ",
+  "class": "letter",
+  "unicode": [
+   "U+1830"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER SA"
+  ],
+  "base": "U+1830",
+  "baseName": "MONGOLIAN LETTER SA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1894"
+  ]
+ },
+ {
+  "z52": "U+1894",
+  "char": "ᢔ",
+  "class": "letter",
+  "unicode": [
+   "U+1830"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER SA"
+  ],
+  "base": "U+1830",
+  "baseName": "MONGOLIAN LETTER SA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1893"
+  ]
+ },
+ {
+  "z52": "U+1896",
+  "char": "ᢖ",
+  "class": "letter",
+  "unicode": [
+   "U+1831"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER SHA"
+  ],
+  "base": "U+1831",
+  "baseName": "MONGOLIAN LETTER SHA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1897"
+  ]
+ },
+ {
+  "z52": "U+1897",
+  "char": "ᢗ",
+  "class": "letter",
+  "unicode": [
+   "U+1831"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER SHA"
+  ],
+  "base": "U+1831",
+  "baseName": "MONGOLIAN LETTER SHA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+1896"
+  ]
+ },
+ {
+  "z52": "U+1898",
+  "char": "ᢘ",
+  "class": "letter",
+  "unicode": [
+   "U+1832",
+   "U+180B"
+  ],
+  "note": "The distinction is carried by FVS1 — an optional, invisible selector.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER TA",
+   "MONGOLIAN FREE VARIATION SELECTOR ONE"
+  ],
+  "base": "U+1832",
+  "baseName": "MONGOLIAN LETTER TA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+1899",
+  "char": "ᢙ",
+  "class": "letter",
+  "unicode": [
+   "U+1833",
+   "U+180B"
+  ],
+  "note": "The distinction is carried by FVS1 — an optional, invisible selector.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER DA",
+   "MONGOLIAN FREE VARIATION SELECTOR ONE"
+  ],
+  "base": "U+1833",
+  "baseName": "MONGOLIAN LETTER DA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+189A",
+  "char": "ᢚ",
+  "class": "letter",
+  "unicode": [
+   "U+1834"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER CHA"
+  ],
+  "base": "U+1834",
+  "baseName": "MONGOLIAN LETTER CHA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+189B",
+  "char": "ᢛ",
+  "class": "letter",
+  "unicode": [
+   "U+1835"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER JA"
+  ],
+  "base": "U+1835",
+  "baseName": "MONGOLIAN LETTER JA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+189C",
+  "char": "ᢜ",
+  "class": "letter",
+  "unicode": [
+   "U+1836",
+   "U+180B"
+  ],
+  "note": "The distinction is carried by FVS1 — an optional, invisible selector.",
+  "unicodeNames": [
+   "MONGOLIAN LETTER YA",
+   "MONGOLIAN FREE VARIATION SELECTOR ONE"
+  ],
+  "base": "U+1836",
+  "baseName": "MONGOLIAN LETTER YA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+189D",
+  "char": "ᢝ",
+  "class": "letter",
+  "unicode": [
+   "U+1837"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER RA"
+  ],
+  "base": "U+1837",
+  "baseName": "MONGOLIAN LETTER RA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+189E"
+  ]
+ },
+ {
+  "z52": "U+189E",
+  "char": "ᢞ",
+  "class": "letter",
+  "unicode": [
+   "U+1837"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER RA"
+  ],
+  "base": "U+1837",
+  "baseName": "MONGOLIAN LETTER RA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+189D"
+  ]
+ },
+ {
+  "z52": "U+189F",
+  "char": "ᢟ",
+  "class": "letter",
+  "unicode": [
+   "U+1827"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER EE"
+  ],
+  "base": "U+1827",
+  "baseName": "MONGOLIAN LETTER EE",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+18A0",
+  "char": "ᢠ",
+  "class": "letter",
+  "unicode": [
+   "U+1839"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER FA"
+  ],
+  "base": "U+1839",
+  "baseName": "MONGOLIAN LETTER FA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+18A1",
+   "U+18A2"
+  ]
+ },
+ {
+  "z52": "U+18A1",
+  "char": "ᢡ",
+  "class": "letter",
+  "unicode": [
+   "U+1839"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER FA"
+  ],
+  "base": "U+1839",
+  "baseName": "MONGOLIAN LETTER FA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+18A0",
+   "U+18A2"
+  ]
+ },
+ {
+  "z52": "U+18A2",
+  "char": "ᢢ",
+  "class": "letter",
+  "unicode": [
+   "U+1839"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER FA"
+  ],
+  "base": "U+1839",
+  "baseName": "MONGOLIAN LETTER FA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+18A0",
+   "U+18A1"
+  ]
+ },
+ {
+  "z52": "U+18A3",
+  "char": "ᢣ",
+  "class": "letter",
+  "unicode": [
+   "U+183A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER KA"
+  ],
+  "base": "U+183A",
+  "baseName": "MONGOLIAN LETTER KA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+18A4",
+   "U+18A5"
+  ]
+ },
+ {
+  "z52": "U+18A4",
+  "char": "ᢤ",
+  "class": "letter",
+  "unicode": [
+   "U+183A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER KA"
+  ],
+  "base": "U+183A",
+  "baseName": "MONGOLIAN LETTER KA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+18A3",
+   "U+18A5"
+  ]
+ },
+ {
+  "z52": "U+18A5",
+  "char": "ᢥ",
+  "class": "letter",
+  "unicode": [
+   "U+183A"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER KA"
+  ],
+  "base": "U+183A",
+  "baseName": "MONGOLIAN LETTER KA",
+  "sharedBase": true,
+  "identicalTo": [
+   "U+18A3",
+   "U+18A4"
+  ]
+ },
+ {
+  "z52": "U+18A6",
+  "char": "ᢦ",
+  "class": "letter",
+  "unicode": [
+   "U+183C"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER TSA"
+  ],
+  "base": "U+183C",
+  "baseName": "MONGOLIAN LETTER TSA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+18A7",
+  "char": "ᢧ",
+  "class": "letter",
+  "unicode": [
+   "U+183D"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER ZA"
+  ],
+  "base": "U+183D",
+  "baseName": "MONGOLIAN LETTER ZA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+18A8",
+  "char": "ᢨ",
+  "class": "letter",
+  "unicode": [
+   "U+183E"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER HAA"
+  ],
+  "base": "U+183E",
+  "baseName": "MONGOLIAN LETTER HAA",
+  "sharedBase": false,
+  "identicalTo": []
+ },
+ {
+  "z52": "U+18AA",
+  "char": "ᢪ",
+  "class": "letter",
+  "unicode": [
+   "U+183F"
+  ],
+  "note": "",
+  "unicodeNames": [
+   "MONGOLIAN LETTER ZRA"
+  ],
+  "base": "U+183F",
+  "baseName": "MONGOLIAN LETTER ZRA",
+  "sharedBase": false,
+  "identicalTo": []
+ }
+]

@@ -1,0 +1,82 @@
+z52_code,class,unicode_sequence,unicode_names,base_character,shared_base,identical_correspondence_with,note
+U+0020,space,U+0020,SPACE,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1801,mark,U+1801,MONGOLIAN ELLIPSIS,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1802,mark,U+1802,MONGOLIAN COMMA,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1803,mark,U+1803,MONGOLIAN FULL STOP,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1804,mark,U+1804,MONGOLIAN COLON,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1805,mark,U+1805,MONGOLIAN FOUR DOTS,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1808,mark,U+1808,MONGOLIAN MANCHU COMMA,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+1809,mark,U+1809,MONGOLIAN MANCHU FULL STOP,,no,,Shared mark: used identically in Z52 and Unicode Mongolian text; passes through conversion unchanged.
+U+184F,punctuation,U+00B7,MIDDLE DOT,,no,,
+U+1850,punctuation,U+2048,QUESTION EXCLAMATION MARK,,no,,
+U+1851,punctuation,U+2049,EXCLAMATION QUESTION MARK,,no,,
+U+1852,punctuation,U+0021,EXCLAMATION MARK,,no,,
+U+1853,punctuation,U+003F,QUESTION MARK,,no,,
+U+1854,punctuation,U+003B,SEMICOLON,,no,,
+U+1855,punctuation,U+0028,LEFT PARENTHESIS,,no,,
+U+1856,punctuation,U+0029,RIGHT PARENTHESIS,,no,,
+U+1857,punctuation,U+3008,LEFT ANGLE BRACKET,,no,,
+U+1858,punctuation,U+3009,RIGHT ANGLE BRACKET,,no,,
+U+1859,punctuation,U+3014,LEFT TORTOISE SHELL BRACKET,,no,,
+U+185A,punctuation,U+3015,RIGHT TORTOISE SHELL BRACKET,,no,,
+U+185B,punctuation,U+300A,LEFT DOUBLE ANGLE BRACKET,,no,,
+U+185C,punctuation,U+300B,RIGHT DOUBLE ANGLE BRACKET,,no,,
+U+185D,punctuation,U+300E,LEFT WHITE CORNER BRACKET,,no,,
+U+185E,punctuation,U+300F,RIGHT WHITE CORNER BRACKET,,no,,
+U+185F,punctuation,U+002C,COMMA,,no,,
+U+1860,punctuation,U+00D7,MULTIPLICATION SIGN,,no,,
+U+1861,punctuation,U+203B,REFERENCE MARK,,no,,
+U+1862,punctuation,U+002D,HYPHEN-MINUS,,no,,
+U+1863,punctuation,U+007C,VERTICAL LINE,,no,,
+U+1865,letter,U+1821,MONGOLIAN LETTER E,U+1821,no,,
+U+1866,letter,,,,no,,No independent Unicode correspondence: a word-final element that Unicode text expresses only through the final form of the preceding letter. The reference fragment tables absorb it into the preceding letters' forms.
+U+1867,letter,U+1820,MONGOLIAN LETTER A,U+1820,yes,U+186A,"Depends on the word's vowel harmony: A in masculine (chagh) words, E in feminine (hundii) words."
+U+1868,letter,U+180E U+1820,MONGOLIAN VOWEL SEPARATOR; MONGOLIAN LETTER A,U+1820,yes,,"Depends on the word's vowel harmony: Mongolian Vowel Separator + A in masculine (chagh) words, Mongolian Vowel Separator + E in feminine (hundii) words. The separated vowel is written with the Mongolian vowel separator (MVS)."
+U+186A,letter,U+1820,MONGOLIAN LETTER A,U+1820,yes,U+1867,"Depends on the word's vowel harmony: A in masculine (chagh) words, E in feminine (hundii) words."
+U+186B,letter,U+1822,MONGOLIAN LETTER I,U+1822,yes,,
+U+186C,letter,U+180D U+1822,MONGOLIAN FREE VARIATION SELECTOR THREE; MONGOLIAN LETTER I,U+1822,yes,,"The distinction is carried by FVS3 — an optional, invisible selector."
+U+186D,letter,U+1823,MONGOLIAN LETTER O,U+1823,no,,"Depends on the word's vowel harmony: O in masculine (chagh) words, Ue in feminine (hundii) words."
+U+186E,letter,,,,no,,No Unicode correspondence: the reference fragment tables map every fragment containing this code to the empty string. The distinction it carries is not represented in Unicode text at all.
+U+186F,letter,U+1828,MONGOLIAN LETTER NA,U+1828,yes,,
+U+1870,letter,U+1828 U+180E U+1820,MONGOLIAN LETTER NA; MONGOLIAN VOWEL SEPARATOR; MONGOLIAN LETTER A,U+1828,yes,,"Depends on the word's vowel harmony: Na + Mongolian Vowel Separator + A in masculine (chagh) words, Na + Mongolian Vowel Separator + E in feminine (hundii) words. The separated vowel is written with the Mongolian vowel separator (MVS)."
+U+1871,letter,U+1828 U+180B,MONGOLIAN LETTER NA; MONGOLIAN FREE VARIATION SELECTOR ONE,U+1828,yes,,"The distinction is carried by FVS1 — an optional, invisible selector."
+U+1872,letter,U+182A,MONGOLIAN LETTER BA,U+182A,yes,U+1873 U+1874,
+U+1873,letter,U+182A,MONGOLIAN LETTER BA,U+182A,yes,U+1872 U+1874,
+U+1874,letter,U+182A,MONGOLIAN LETTER BA,U+182A,yes,U+1872 U+1873,
+U+1875,letter,U+182B,MONGOLIAN LETTER PA,U+182B,yes,U+1876 U+1877,
+U+1876,letter,U+182B,MONGOLIAN LETTER PA,U+182B,yes,U+1875 U+1877,
+U+1877,letter,U+182B,MONGOLIAN LETTER PA,U+182B,yes,U+1875 U+1876,
+U+1878,letter,U+182C,MONGOLIAN LETTER QA,U+182C,yes,,
+U+1887,letter,U+182C U+180D,MONGOLIAN LETTER QA; MONGOLIAN FREE VARIATION SELECTOR THREE,U+182C,yes,,"The distinction is carried by FVS3 — an optional, invisible selector."
+U+1888,letter,U+182D,MONGOLIAN LETTER GA,U+182D,yes,U+188A U+188B,
+U+1889,letter,U+182D U+180E U+1820,MONGOLIAN LETTER GA; MONGOLIAN VOWEL SEPARATOR; MONGOLIAN LETTER A,U+182D,yes,,Written with a separated final vowel (MVS).
+U+188A,letter,U+182D,MONGOLIAN LETTER GA,U+182D,yes,U+1888 U+188B,
+U+188B,letter,U+182D,MONGOLIAN LETTER GA,U+182D,yes,U+1888 U+188A,
+U+188C,letter,U+182E,MONGOLIAN LETTER MA,U+182E,yes,U+188D U+188E,
+U+188D,letter,U+182E,MONGOLIAN LETTER MA,U+182E,yes,U+188C U+188E,
+U+188E,letter,U+182E,MONGOLIAN LETTER MA,U+182E,yes,U+188C U+188D,
+U+188F,letter,U+182F,MONGOLIAN LETTER LA,U+182F,yes,U+1890 U+1891,
+U+1890,letter,U+182F,MONGOLIAN LETTER LA,U+182F,yes,U+188F U+1891,
+U+1891,letter,U+182F,MONGOLIAN LETTER LA,U+182F,yes,U+188F U+1890,
+U+1893,letter,U+1830,MONGOLIAN LETTER SA,U+1830,yes,U+1894,
+U+1894,letter,U+1830,MONGOLIAN LETTER SA,U+1830,yes,U+1893,
+U+1896,letter,U+1831,MONGOLIAN LETTER SHA,U+1831,yes,U+1897,
+U+1897,letter,U+1831,MONGOLIAN LETTER SHA,U+1831,yes,U+1896,
+U+1898,letter,U+1832 U+180B,MONGOLIAN LETTER TA; MONGOLIAN FREE VARIATION SELECTOR ONE,U+1832,no,,"The distinction is carried by FVS1 — an optional, invisible selector."
+U+1899,letter,U+1833 U+180B,MONGOLIAN LETTER DA; MONGOLIAN FREE VARIATION SELECTOR ONE,U+1833,no,,"The distinction is carried by FVS1 — an optional, invisible selector."
+U+189A,letter,U+1834,MONGOLIAN LETTER CHA,U+1834,no,,
+U+189B,letter,U+1835,MONGOLIAN LETTER JA,U+1835,no,,
+U+189C,letter,U+1836 U+180B,MONGOLIAN LETTER YA; MONGOLIAN FREE VARIATION SELECTOR ONE,U+1836,no,,"The distinction is carried by FVS1 — an optional, invisible selector."
+U+189D,letter,U+1837,MONGOLIAN LETTER RA,U+1837,yes,U+189E,
+U+189E,letter,U+1837,MONGOLIAN LETTER RA,U+1837,yes,U+189D,
+U+189F,letter,U+1827,MONGOLIAN LETTER EE,U+1827,no,,
+U+18A0,letter,U+1839,MONGOLIAN LETTER FA,U+1839,yes,U+18A1 U+18A2,
+U+18A1,letter,U+1839,MONGOLIAN LETTER FA,U+1839,yes,U+18A0 U+18A2,
+U+18A2,letter,U+1839,MONGOLIAN LETTER FA,U+1839,yes,U+18A0 U+18A1,
+U+18A3,letter,U+183A,MONGOLIAN LETTER KA,U+183A,yes,U+18A4 U+18A5,
+U+18A4,letter,U+183A,MONGOLIAN LETTER KA,U+183A,yes,U+18A3 U+18A5,
+U+18A5,letter,U+183A,MONGOLIAN LETTER KA,U+183A,yes,U+18A3 U+18A4,
+U+18A6,letter,U+183C,MONGOLIAN LETTER TSA,U+183C,no,,
+U+18A7,letter,U+183D,MONGOLIAN LETTER ZA,U+183D,no,,
+U+18A8,letter,U+183E,MONGOLIAN LETTER HAA,U+183E,no,,
+U+18AA,letter,U+183F,MONGOLIAN LETTER ZRA,U+183F,no,,
