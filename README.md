@@ -13,6 +13,7 @@ piece of software to the next.
 the Mongolian Script](BUILD-ON-Z52.md) — the case for storing and
 training in Z52 and mapping to every other standard at the edge. Also
 live at https://zmongol.com/build-on-z52/.
+中文版：[建立在 Z52 之上：蒙古文字的定点](BUILD-ON-Z52.zh.md)。
 
 The inventory is 81 codes:
 
