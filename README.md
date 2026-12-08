@@ -9,6 +9,11 @@ Z52 text contains no variation selectors and no shaping controls, so
 it behaves like Latin text: plain, searchable, and stable from one
 piece of software to the next.
 
+**Why Z52?** Read the open article: [Build on Z52: The Fixed Point of
+the Mongolian Script](BUILD-ON-Z52.md) — the case for storing and
+training in Z52 and mapping to every other standard at the edge. Also
+live at https://zmongol.com/build-on-z52/.
+
 The inventory is 81 codes:
 
 | Class       | Count | Range / codes                          |
